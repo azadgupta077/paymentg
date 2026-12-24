@@ -1,2 +1,0 @@
-# paymentg
-Payment Getaway
